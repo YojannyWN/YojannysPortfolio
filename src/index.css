@@ -95,8 +95,17 @@ nav{
 }
 
 .project-card a {
-  color: #2563eb;
+  color: #022450;
   font-weight: bold;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.project-card a:hover,
+.project-card a:focus-visible {
+  color: #5269E0;
+  font-weight: bold;
+  text-decoration: underline;
 }
 
 .contact-form {
