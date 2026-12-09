@@ -1,7 +1,7 @@
 function Footer() {
     return (
       <footer className="footer">
-        <p> Yojanny's Portfolio 2026</p>
+        <p> Yojanny's Portfolio </p>
         <p>
           <a href="https://github.com/YojannyWN" target="_blank" rel="noreferrer">
             My GitHub
