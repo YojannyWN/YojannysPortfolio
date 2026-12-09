@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/YojannysPortfolio/static/css/main.5fcbe293.css",
+    "main.js": "/YojannysPortfolio/static/js/main.c4aacbe4.js",
+    "index.html": "/YojannysPortfolio/index.html",
+    "main.5fcbe293.css.map": "/YojannysPortfolio/static/css/main.5fcbe293.css.map",
+    "main.c4aacbe4.js.map": "/YojannysPortfolio/static/js/main.c4aacbe4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5fcbe293.css",
+    "static/js/main.c4aacbe4.js"
+  ]
+}
