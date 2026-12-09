@@ -1,7 +1,7 @@
 {
-  "name": "myportfolio",
+  "name": "YojannysPortfolio",
   "version": "0.1.0",
-  "homepage": "https://YojannyWN.github.io/myportfolio",
+  "homepage": "https://YojannyWN.github.io/YojannysPortfolio",
   "private": false,
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
